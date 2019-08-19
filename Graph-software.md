@@ -45,3 +45,12 @@
 - python networks
 
 - Gephi
+
+- Elise Devaux
+  - List of free graph visualization web app or software
+    - https://medium.com/@Elise_Deux/list-of-free-graph-visualization-applications-9c4ff5c1b3cd
+  - The graph visualization landscape 2019
+    - https://www.analyticbridge.datasciencecentral.com/profiles/blogs/the-graph-visualization-landscape-2019
+
+- WebGraphviz is Graphviz in the Browser
+  - http://webgraphviz.com/
