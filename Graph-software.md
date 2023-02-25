@@ -40,7 +40,7 @@
 - xgap
 
 - binder repository gap-teaching
-  - https://github.com/alex-konovalov/gap-teaching
+  - https://github.com/olexandr-konovalov/gap-teaching
 
 - python networks
 
